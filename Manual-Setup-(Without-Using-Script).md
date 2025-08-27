@@ -150,7 +150,7 @@ The cron entry should look something similar to the below entry after replacing 
 Help with using the cron editor:
 
 - Typing `i` will allow you to type text into the editor.
-- Pressing ESC and typing `:wq` will save and close the editor.
+- Pressing `ESC` and typing `:wq` will save and close the editor.
 
 ## Step 7: Reboot Your UniFi Controller
 
