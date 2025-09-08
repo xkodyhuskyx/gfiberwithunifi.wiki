@@ -1,3 +1,6 @@
+# THIS GUIDE IS OUTDATED - PLEASE USE THE GUIDE AT: 
+# https://www.thefloofyfox.com/guides/technical/gfiber-with-unifi
+
 # Manual Setup (Without Using Script)
 
 This guide walks you through the process of manually configuring your equipment without using the provided script.
